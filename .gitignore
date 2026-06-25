@@ -1,0 +1,4 @@
+*.pth
+presentation_videos/
+.idea/
+.venv/
